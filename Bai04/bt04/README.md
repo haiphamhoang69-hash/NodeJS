@@ -37,12 +37,24 @@ Kiểm tra dữ liệu nhập vào và xử lý lỗi.
 
 3. Hình ảnh minh họa:
 
-Ảnh cài đặt thư viện.
 Ảnh chạy chương trình trên Terminal.
+
+
+<img width="379" height="42" alt="image" src="https://github.com/user-attachments/assets/d09f8cbc-6369-428a-9cd6-5960c0248fed" />
+
+
 Ảnh giao diện nhập điểm.
+
+
+<img width="593" height="405" alt="image" src="https://github.com/user-attachments/assets/14db702b-6805-4011-82d6-2f3f6276b537" />
+
+
 Ảnh kết quả tính điểm.
 
-Ảnh kết quả tính điểm trên hosting.
+
+<img width="260" height="178" alt="image" src="https://github.com/user-attachments/assets/4c1f9b1b-3b47-43b5-a549-d5c75a1d0e3e" />
+
+
 4. Kết luận
 
 Đã xây dựng thành công ứng dụng tính điểm học tập bằng Express Framework và Pug, thực hiện đầy đủ các chức năng theo yêu cầu bài thực hành.
