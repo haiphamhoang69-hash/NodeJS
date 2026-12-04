@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Vườn trái cây Nhà Hải</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f1f8e9;
+            margin: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2e7d32;
+        }
+
+        h3 {
+            color: #388e3c;
+        }
+
+        .search {
+            text-align: center;
+            margin: 20px;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        button {
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        table {
+            width: 100%;
+            background: white;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background: #4caf50;
+            color: white;
+        }
+
+        a {
+            color: #2e7d32;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🍉 VƯỜN TRÁI CÂY NHÀ HẢI 🍊</h1>
+
+    <h2 style="text-align:center">
+        <%= title %>
+    </h2>
+
+    <div class="search">
+
+        <h3>Tìm kiếm trái cây</h3>
+
+        <form action="/search" method="GET">
+            <input type="text" name="name"
+                placeholder="Nhập tên trái cây...">
+
+            <button type="submit">Tìm kiếm</button>
+        </form>
+
+        <h3>Lọc trái cây theo giá</h3>
+
+        <form action="/filter" method="GET">
+            <input type="number" name="maxPrice"
+                placeholder="Nhập giá tối đa (VNĐ)"
+                min="0" required>
+
+            <button type="submit">Lọc giá</button>
+        </form>
+
+    </div>
+
+    <hr>
+
+    <h3>Danh sách trái cây tại vườn</h3>
+
+    <table>
+        <tr>
+            <th>Mã trái cây</th>
+            <th>Tên trái cây</th>
+            <th>Giá (VNĐ/kg)</th>
+            <th>Danh mục</th>
+            <th>Chi tiết</th>
+        </tr>
+
+        <% products.forEach(function(p) { %>
+
+        <tr>
+            <td><%= p.id %></td>
+
+            <td><%= p.name %></td>
+
+            <td><%= p.price.toLocaleString('vi-VN') %></td>
+
+            <td><%= p.category %></td>
+
+            <td>
+                <a href="/products/<%= p.id %>">
+                    Xem chi tiết
+                </a>
+            </td>
+        </tr>
+
+        <% }) %>
+
+    </table>
+
+    <% if (products.length === 0) { %>
+        <h3>Không tìm thấy trái cây!</h3>
+    <% } %>
+
+    <br>
+
+    <a href="/products">Xem tất cả trái cây</a>
+
+</body>
+</html>
