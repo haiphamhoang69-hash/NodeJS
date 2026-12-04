@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chi tiết sách</title>
+</head>
+<body>
+
+    <h1>CHI TIẾT SÁCH</h1>
+
+    <p>Mã sách: <%= book.id %></p>
+    <p>Tên sách: <%= book.name %></p>
+    <p>Tác giả: <%= book.author %></p>
+    <p>Thể loại: <%= book.category %></p>
+    <p>Năm xuất bản: <%= book.year %></p>
+    <p>Số lượng: <%= book.quantity %></p>
+
+    <hr>
+
+    <h2>Sửa thông tin sách</h2>
+
+    <form action="/books/edit/<%= book.id %>" method="POST">
+        <p>Tên sách:</p>
+        <input name="name" value="<%= book.name %>" required>
+
+        <p>Tác giả:</p>
+        <input name="author" value="<%= book.author %>" required>
+
+        <p>Thể loại:</p>
+        <input name="category" value="<%= book.category %>" required>
+
+        <p>Năm xuất bản:</p>
+        <input type="number" name="year" value="<%= book.year %>" min="1" required>
+
+        <p>Số lượng:</p>
+        <input type="number" name="quantity" value="<%= book.quantity %>" min="0" required>
+
+        <br><br>
+        <button type="submit">Cập nhật</button>
+    </form>
+
+    <br>
+    <a href="/books">Quay lại danh sách</a>
+
+</body>
+</html>
