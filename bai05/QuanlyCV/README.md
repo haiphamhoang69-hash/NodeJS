@@ -260,13 +260,8 @@ Truy cập đường dẫn ứng dụng được hosting cung cấp và kiểm t
 
 Link ứng dụng đã triển khai:
 
-text
-[Điền URL Render sau khi triển khai thành công]
+https://bai05-quanlycv-8jml.onrender.com
 
-
-Ảnh minh chứng triển khai:
-
-[Thêm ảnh quá trình Deploy thành công và kết quả API trên hosting tại đây.]
 
 9. Kết luận
 
